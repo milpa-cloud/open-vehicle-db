@@ -1,0 +1,11 @@
+[
+  { "id": "audi-a4", "make_id": "audi", "name": "A4", "type": "sedan", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1994, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "audi-a6", "make_id": "audi", "name": "A6", "type": "sedan", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1994, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "audi-q5", "make_id": "audi", "name": "Q5", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2008, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "audi-q7", "make_id": "audi", "name": "Q7", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2005, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "audi-a3", "make_id": "audi", "name": "A3", "type": "hatchback", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1996, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "audi-tt", "make_id": "audi", "name": "TT", "type": "coupe", "fuel": ["gasoline", "diesel"], "markets": ["global"], "production": { "from": 1998, "to": 2023 }, "wikidata": null, "aliases": [] },
+  { "id": "audi-r8", "make_id": "audi", "name": "R8", "type": "coupe", "fuel": ["gasoline"], "markets": ["global"], "production": { "from": 2006, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "audi-etron", "make_id": "audi", "name": "e-tron", "type": "suv", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2018, "to": null }, "wikidata": null, "aliases": ["Q8 e-tron"] },
+  { "id": "audi-q3", "make_id": "audi", "name": "Q3", "type": "crossover", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2011, "to": null }, "wikidata": null, "aliases": [] }
+]

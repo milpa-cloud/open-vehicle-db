@@ -1,0 +1,7 @@
+[
+  { "id": "fiat-500", "make_id": "fiat", "name": "500", "type": "hatchback", "fuel": ["gasoline", "electric"], "markets": ["global"], "production": { "from": 1957, "to": null }, "wikidata": null, "aliases": ["Cinquecento"] },
+  { "id": "fiat-panda", "make_id": "fiat", "name": "Panda", "type": "hatchback", "fuel": ["gasoline", "lpg", "hybrid"], "markets": ["eu", "latam"], "production": { "from": 1980, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "fiat-tipo", "make_id": "fiat", "name": "Tipo", "type": "sedan", "fuel": ["gasoline", "diesel"], "markets": ["eu", "latam", "me", "africa"], "production": { "from": 1988, "to": null }, "wikidata": null, "aliases": ["Egea", "Siena"] },
+  { "id": "fiat-pulse", "make_id": "fiat", "name": "Pulse", "type": "crossover", "fuel": ["gasoline", "hybrid"], "markets": ["latam"], "production": { "from": 2021, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "fiat-fastback", "make_id": "fiat", "name": "Fastback", "type": "crossover", "fuel": ["gasoline", "hybrid"], "markets": ["latam"], "production": { "from": 2022, "to": null }, "wikidata": null, "aliases": [] }
+]

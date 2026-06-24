@@ -1,0 +1,9 @@
+[
+  { "id": "mazda-cx5", "make_id": "mazda", "name": "CX-5", "type": "suv", "fuel": ["gasoline", "diesel", "hybrid"], "markets": ["global"], "production": { "from": 2012, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "mazda-cx9", "make_id": "mazda", "name": "CX-9", "type": "suv", "fuel": ["gasoline"], "markets": ["na", "oceania", "me"], "production": { "from": 2006, "to": null }, "wikidata": null, "aliases": ["CX-90"] },
+  { "id": "mazda-3", "make_id": "mazda", "name": "Mazda3", "type": "sedan", "fuel": ["gasoline", "diesel", "hybrid"], "markets": ["global"], "production": { "from": 2003, "to": null }, "wikidata": null, "aliases": ["323"] },
+  { "id": "mazda-6", "make_id": "mazda", "name": "Mazda6", "type": "sedan", "fuel": ["gasoline", "diesel"], "markets": ["global"], "production": { "from": 2002, "to": null }, "wikidata": null, "aliases": ["Atenza"] },
+  { "id": "mazda-mx5", "make_id": "mazda", "name": "MX-5", "type": "convertible", "fuel": ["gasoline"], "markets": ["global"], "production": { "from": 1989, "to": null }, "wikidata": null, "aliases": ["Miata", "Roadster"] },
+  { "id": "mazda-cx3", "make_id": "mazda", "name": "CX-3", "type": "crossover", "fuel": ["gasoline", "diesel"], "markets": ["global"], "production": { "from": 2015, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "mazda-cx30", "make_id": "mazda", "name": "CX-30", "type": "crossover", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 2019, "to": null }, "wikidata": null, "aliases": [] }
+]

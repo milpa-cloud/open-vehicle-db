@@ -1,0 +1,11 @@
+[
+  { "id": "ford-f150", "make_id": "ford", "name": "F-150", "type": "pickup", "fuel": ["gasoline", "hybrid", "electric"], "markets": ["na"], "production": { "from": 1948, "to": null }, "wikidata": null, "aliases": ["F150", "Lightning"] },
+  { "id": "ford-mustang", "make_id": "ford", "name": "Mustang", "type": "coupe", "fuel": ["gasoline", "electric"], "markets": ["global"], "production": { "from": 1964, "to": null }, "wikidata": null, "aliases": ["Mach-E"] },
+  { "id": "ford-explorer", "make_id": "ford", "name": "Explorer", "type": "suv", "fuel": ["gasoline", "hybrid", "phev"], "markets": ["na", "latam"], "production": { "from": 1990, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "ford-escape", "make_id": "ford", "name": "Escape", "type": "crossover", "fuel": ["gasoline", "hybrid", "phev"], "markets": ["na", "eu"], "production": { "from": 2000, "to": null }, "wikidata": null, "aliases": ["Kuga"] },
+  { "id": "ford-bronco", "make_id": "ford", "name": "Bronco", "type": "suv", "fuel": ["gasoline"], "markets": ["na", "latam"], "production": { "from": 1966, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "ford-ranger", "make_id": "ford", "name": "Ranger", "type": "pickup", "fuel": ["gasoline", "diesel", "hybrid"], "markets": ["global"], "production": { "from": 1983, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "ford-expedition", "make_id": "ford", "name": "Expedition", "type": "suv", "fuel": ["gasoline", "hybrid"], "markets": ["na", "me"], "production": { "from": 1996, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "ford-edge", "make_id": "ford", "name": "Edge", "type": "crossover", "fuel": ["gasoline"], "markets": ["na", "eu"], "production": { "from": 2006, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "ford-maverick", "make_id": "ford", "name": "Maverick", "type": "pickup", "fuel": ["gasoline", "hybrid"], "markets": ["na", "latam"], "production": { "from": 2021, "to": null }, "wikidata": null, "aliases": [] }
+]

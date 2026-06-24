@@ -1,0 +1,8 @@
+[
+  { "id": "mitsubishi-outlander", "make_id": "mitsubishi", "name": "Outlander", "type": "suv", "fuel": ["gasoline", "phev"], "markets": ["global"], "production": { "from": 2001, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "mitsubishi-eclipse-cross", "make_id": "mitsubishi", "name": "Eclipse Cross", "type": "crossover", "fuel": ["gasoline", "phev"], "markets": ["global"], "production": { "from": 2017, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "mitsubishi-l200", "make_id": "mitsubishi", "name": "L200", "type": "pickup", "fuel": ["diesel", "gasoline"], "markets": ["eu", "latam", "asia", "africa", "oceania"], "production": { "from": 1978, "to": null }, "wikidata": null, "aliases": ["Triton", "Strada"] },
+  { "id": "mitsubishi-pajero", "make_id": "mitsubishi", "name": "Pajero", "type": "suv", "fuel": ["diesel", "gasoline"], "markets": ["global"], "production": { "from": 1981, "to": null }, "wikidata": null, "aliases": ["Montero", "Shogun"] },
+  { "id": "mitsubishi-asx", "make_id": "mitsubishi", "name": "ASX", "type": "crossover", "fuel": ["gasoline", "phev"], "markets": ["eu", "asia", "oceania"], "production": { "from": 2010, "to": null }, "wikidata": null, "aliases": ["RVR", "Outlander Sport"] },
+  { "id": "mitsubishi-lancer", "make_id": "mitsubishi", "name": "Lancer", "type": "sedan", "fuel": ["gasoline"], "markets": ["global"], "production": { "from": 1973, "to": 2017 }, "wikidata": null, "aliases": ["Galant Fortis", "Evo"] }
+]

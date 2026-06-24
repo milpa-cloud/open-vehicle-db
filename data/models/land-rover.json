@@ -1,0 +1,8 @@
+[
+  { "id": "land-rover-defender", "make_id": "land-rover", "name": "Defender", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1983, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "land-rover-discovery", "make_id": "land-rover", "name": "Discovery", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1989, "to": null }, "wikidata": null, "aliases": ["Disco"] },
+  { "id": "land-rover-range-rover", "make_id": "land-rover", "name": "Range Rover", "type": "suv", "fuel": ["gasoline", "diesel", "phev", "electric"], "markets": ["global"], "production": { "from": 1970, "to": null }, "wikidata": null, "aliases": ["RR", "Vogue"] },
+  { "id": "land-rover-range-rover-sport", "make_id": "land-rover", "name": "Range Rover Sport", "type": "suv", "fuel": ["gasoline", "diesel", "phev", "electric"], "markets": ["global"], "production": { "from": 2005, "to": null }, "wikidata": null, "aliases": ["RRS"] },
+  { "id": "land-rover-discovery-sport", "make_id": "land-rover", "name": "Discovery Sport", "type": "crossover", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2014, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "land-rover-range-rover-evoque", "make_id": "land-rover", "name": "Range Rover Evoque", "type": "crossover", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2011, "to": null }, "wikidata": null, "aliases": [] }
+]

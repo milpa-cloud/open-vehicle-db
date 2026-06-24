@@ -1,0 +1,11 @@
+[
+  { "id": "kia-sportage", "make_id": "kia", "name": "Sportage", "type": "suv", "fuel": ["gasoline", "diesel", "hybrid", "phev"], "markets": ["global"], "production": { "from": 1993, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "kia-sorento", "make_id": "kia", "name": "Sorento", "type": "suv", "fuel": ["gasoline", "diesel", "hybrid", "phev"], "markets": ["global"], "production": { "from": 2002, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "kia-carnival", "make_id": "kia", "name": "Carnival", "type": "minivan", "fuel": ["gasoline", "diesel", "hybrid"], "markets": ["global"], "production": { "from": 1998, "to": null }, "wikidata": null, "aliases": ["Sedona"] },
+  { "id": "kia-seltos", "make_id": "kia", "name": "Seltos", "type": "crossover", "fuel": ["gasoline", "diesel"], "markets": ["asia", "latam", "oceania"], "production": { "from": 2019, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "kia-k5", "make_id": "kia", "name": "K5", "type": "sedan", "fuel": ["gasoline", "hybrid"], "markets": ["na", "asia"], "production": { "from": 2010, "to": null }, "wikidata": null, "aliases": ["Optima"] },
+  { "id": "kia-picanto", "make_id": "kia", "name": "Picanto", "type": "hatchback", "fuel": ["gasoline"], "markets": ["eu", "latam", "asia", "africa"], "production": { "from": 2004, "to": null }, "wikidata": null, "aliases": ["Morning"] },
+  { "id": "kia-ev6", "make_id": "kia", "name": "EV6", "type": "crossover", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2021, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "kia-ev9", "make_id": "kia", "name": "EV9", "type": "suv", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2023, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "kia-telluride", "make_id": "kia", "name": "Telluride", "type": "suv", "fuel": ["gasoline"], "markets": ["na"], "production": { "from": 2019, "to": null }, "wikidata": null, "aliases": [] }
+]

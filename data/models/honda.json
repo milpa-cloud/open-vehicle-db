@@ -1,0 +1,12 @@
+[
+  { "id": "honda-civic", "make_id": "honda", "name": "Civic", "type": "sedan", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 1972, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "honda-accord", "make_id": "honda", "name": "Accord", "type": "sedan", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 1976, "to": null }, "wikidata": null, "aliases": ["Inspire"] },
+  { "id": "honda-crv", "make_id": "honda", "name": "CR-V", "type": "suv", "fuel": ["gasoline", "hybrid", "phev"], "markets": ["global"], "production": { "from": 1995, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "honda-pilot", "make_id": "honda", "name": "Pilot", "type": "suv", "fuel": ["gasoline"], "markets": ["na"], "production": { "from": 2002, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "honda-hrv", "make_id": "honda", "name": "HR-V", "type": "crossover", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 1998, "to": null }, "wikidata": null, "aliases": ["Vezel"] },
+  { "id": "honda-fit", "make_id": "honda", "name": "Fit", "type": "hatchback", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 2001, "to": null }, "wikidata": null, "aliases": ["Jazz"] },
+  { "id": "honda-city", "make_id": "honda", "name": "City", "type": "sedan", "fuel": ["gasoline", "hybrid"], "markets": ["asia", "latam"], "production": { "from": 1981, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "honda-ridgeline", "make_id": "honda", "name": "Ridgeline", "type": "pickup", "fuel": ["gasoline"], "markets": ["na"], "production": { "from": 2005, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "honda-passport", "make_id": "honda", "name": "Passport", "type": "suv", "fuel": ["gasoline"], "markets": ["na"], "production": { "from": 1993, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "honda-prologue", "make_id": "honda", "name": "Prologue", "type": "suv", "fuel": ["electric"], "markets": ["na"], "production": { "from": 2024, "to": null }, "wikidata": null, "aliases": [] }
+]

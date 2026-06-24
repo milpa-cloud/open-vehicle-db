@@ -1,0 +1,8 @@
+[
+  { "id": "porsche-911", "make_id": "porsche", "name": "911", "type": "coupe", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 1963, "to": null }, "wikidata": null, "aliases": ["Carrera", "Turbo", "GT3"] },
+  { "id": "porsche-cayenne", "make_id": "porsche", "name": "Cayenne", "type": "suv", "fuel": ["gasoline", "diesel", "hybrid", "phev"], "markets": ["global"], "production": { "from": 2002, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "porsche-macan", "make_id": "porsche", "name": "Macan", "type": "crossover", "fuel": ["gasoline", "electric"], "markets": ["global"], "production": { "from": 2014, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "porsche-panamera", "make_id": "porsche", "name": "Panamera", "type": "sedan", "fuel": ["gasoline", "phev"], "markets": ["global"], "production": { "from": 2009, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "porsche-taycan", "make_id": "porsche", "name": "Taycan", "type": "sedan", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2019, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "porsche-718", "make_id": "porsche", "name": "718", "type": "convertible", "fuel": ["gasoline", "electric"], "markets": ["global"], "production": { "from": 2016, "to": null }, "wikidata": null, "aliases": ["Boxster", "Cayman"] }
+]

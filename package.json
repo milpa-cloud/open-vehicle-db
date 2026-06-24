@@ -1,0 +1,42 @@
+{
+  "name": "open-vehicle-db",
+  "version": "0.1.0",
+  "description": "Open source global vehicle database — makes, models, specs. The free alternative to Chrome Data.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "validate": "tsx scripts/validate.ts",
+    "build": "tsx scripts/build.ts",
+    "sync:wikidata": "tsx scripts/sync-wikidata.ts",
+    "prepublishOnly": "npm run validate && npm run build"
+  },
+  "files": [
+    "dist/",
+    "data/"
+  ],
+  "keywords": [
+    "vehicles",
+    "cars",
+    "makes",
+    "models",
+    "automotive",
+    "database",
+    "open-source"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20.0.0",
+    "better-sqlite3": "^9.4.3",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "zod": "^3.22.4"
+  }
+}

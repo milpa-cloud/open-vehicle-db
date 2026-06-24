@@ -1,0 +1,10 @@
+[
+  { "id": "subaru-outback", "make_id": "subaru", "name": "Outback", "type": "wagon", "fuel": ["gasoline", "hybrid"], "markets": ["na", "oceania", "latam"], "production": { "from": 1994, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "subaru-forester", "make_id": "subaru", "name": "Forester", "type": "suv", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 1997, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "subaru-impreza", "make_id": "subaru", "name": "Impreza", "type": "sedan", "fuel": ["gasoline"], "markets": ["global"], "production": { "from": 1992, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "subaru-wrx", "make_id": "subaru", "name": "WRX", "type": "sedan", "fuel": ["gasoline"], "markets": ["na", "oceania", "latam"], "production": { "from": 1992, "to": null }, "wikidata": null, "aliases": ["STI"] },
+  { "id": "subaru-legacy", "make_id": "subaru", "name": "Legacy", "type": "sedan", "fuel": ["gasoline"], "markets": ["na", "asia"], "production": { "from": 1989, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "subaru-crosstrek", "make_id": "subaru", "name": "Crosstrek", "type": "crossover", "fuel": ["gasoline", "hybrid", "phev"], "markets": ["na", "oceania"], "production": { "from": 2012, "to": null }, "wikidata": null, "aliases": ["XV"] },
+  { "id": "subaru-ascent", "make_id": "subaru", "name": "Ascent", "type": "suv", "fuel": ["gasoline"], "markets": ["na"], "production": { "from": 2018, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "subaru-brz", "make_id": "subaru", "name": "BRZ", "type": "coupe", "fuel": ["gasoline"], "markets": ["global"], "production": { "from": 2012, "to": null }, "wikidata": null, "aliases": ["86", "GR86"] }
+]

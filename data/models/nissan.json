@@ -1,0 +1,13 @@
+[
+  { "id": "nissan-altima", "make_id": "nissan", "name": "Altima", "type": "sedan", "fuel": ["gasoline", "hybrid"], "markets": ["na", "latam", "me"], "production": { "from": 1992, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "nissan-sentra", "make_id": "nissan", "name": "Sentra", "type": "sedan", "fuel": ["gasoline"], "markets": ["na", "latam", "me"], "production": { "from": 1982, "to": null }, "wikidata": null, "aliases": ["Sunny", "Tiida", "Tsuru"] },
+  { "id": "nissan-rogue", "make_id": "nissan", "name": "Rogue", "type": "suv", "fuel": ["gasoline", "hybrid"], "markets": ["na", "latam"], "production": { "from": 2007, "to": null }, "wikidata": null, "aliases": ["X-Trail"] },
+  { "id": "nissan-pathfinder", "make_id": "nissan", "name": "Pathfinder", "type": "suv", "fuel": ["gasoline", "hybrid"], "markets": ["na", "latam", "me"], "production": { "from": 1985, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "nissan-frontier", "make_id": "nissan", "name": "Frontier", "type": "pickup", "fuel": ["gasoline", "diesel"], "markets": ["na", "latam"], "production": { "from": 1997, "to": null }, "wikidata": null, "aliases": ["Navara", "NP300"] },
+  { "id": "nissan-titan", "make_id": "nissan", "name": "Titan", "type": "pickup", "fuel": ["gasoline", "diesel"], "markets": ["na"], "production": { "from": 2003, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "nissan-murano", "make_id": "nissan", "name": "Murano", "type": "suv", "fuel": ["gasoline"], "markets": ["na", "latam", "me", "asia"], "production": { "from": 2002, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "nissan-qashqai", "make_id": "nissan", "name": "Qashqai", "type": "crossover", "fuel": ["gasoline", "diesel", "hybrid"], "markets": ["eu", "me", "asia", "oceania"], "production": { "from": 2006, "to": null }, "wikidata": null, "aliases": ["Dualis", "Rouge Sport"] },
+  { "id": "nissan-versa", "make_id": "nissan", "name": "Versa", "type": "sedan", "fuel": ["gasoline"], "markets": ["na", "latam"], "production": { "from": 2004, "to": null }, "wikidata": null, "aliases": ["Note", "March"] },
+  { "id": "nissan-leaf", "make_id": "nissan", "name": "Leaf", "type": "hatchback", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2010, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "nissan-gt-r", "make_id": "nissan", "name": "GT-R", "type": "coupe", "fuel": ["gasoline"], "markets": ["global"], "production": { "from": 2007, "to": null }, "wikidata": null, "aliases": ["Godzilla", "Skyline GT-R"] }
+]

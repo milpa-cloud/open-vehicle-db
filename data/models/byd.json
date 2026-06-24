@@ -1,0 +1,9 @@
+[
+  { "id": "byd-han", "make_id": "byd", "name": "Han", "type": "sedan", "fuel": ["electric", "phev"], "markets": ["asia", "eu", "latam"], "production": { "from": 2020, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "byd-tang", "make_id": "byd", "name": "Tang", "type": "suv", "fuel": ["electric", "phev"], "markets": ["asia", "eu"], "production": { "from": 2015, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "byd-song", "make_id": "byd", "name": "Song", "type": "suv", "fuel": ["gasoline", "phev", "electric"], "markets": ["asia", "eu"], "production": { "from": 2016, "to": null }, "wikidata": null, "aliases": ["Song Plus", "Song Pro"] },
+  { "id": "byd-seal", "make_id": "byd", "name": "Seal", "type": "sedan", "fuel": ["electric", "phev"], "markets": ["global"], "production": { "from": 2022, "to": null }, "wikidata": null, "aliases": ["EA"] },
+  { "id": "byd-atto3", "make_id": "byd", "name": "Atto 3", "type": "suv", "fuel": ["electric"], "markets": ["asia", "eu", "oceania"], "production": { "from": 2021, "to": null }, "wikidata": null, "aliases": ["Yuan Plus"] },
+  { "id": "byd-dolphin", "make_id": "byd", "name": "Dolphin", "type": "hatchback", "fuel": ["electric"], "markets": ["asia", "eu", "latam"], "production": { "from": 2021, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "byd-seagull", "make_id": "byd", "name": "Seagull", "type": "hatchback", "fuel": ["electric"], "markets": ["asia", "latam"], "production": { "from": 2023, "to": null }, "wikidata": null, "aliases": ["Seagull", "Haiming"] }
+]

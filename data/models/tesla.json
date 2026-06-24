@@ -1,0 +1,7 @@
+[
+  { "id": "tesla-model-3", "make_id": "tesla", "name": "Model 3", "type": "sedan", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2017, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "tesla-model-s", "make_id": "tesla", "name": "Model S", "type": "sedan", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2012, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "tesla-model-x", "make_id": "tesla", "name": "Model X", "type": "suv", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2015, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "tesla-model-y", "make_id": "tesla", "name": "Model Y", "type": "crossover", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2020, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "tesla-cybertruck", "make_id": "tesla", "name": "Cybertruck", "type": "pickup", "fuel": ["electric"], "markets": ["na"], "production": { "from": 2023, "to": null }, "wikidata": null, "aliases": [] }
+]

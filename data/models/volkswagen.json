@@ -1,0 +1,12 @@
+[
+  { "id": "volkswagen-golf", "make_id": "volkswagen", "name": "Golf", "type": "hatchback", "fuel": ["gasoline", "diesel", "hybrid", "phev"], "markets": ["global"], "production": { "from": 1974, "to": null }, "wikidata": null, "aliases": ["Rabbit", "GTI"] },
+  { "id": "volkswagen-jetta", "make_id": "volkswagen", "name": "Jetta", "type": "sedan", "fuel": ["gasoline", "diesel", "hybrid"], "markets": ["global"], "production": { "from": 1979, "to": null }, "wikidata": null, "aliases": ["Bora", "Vento"] },
+  { "id": "volkswagen-passat", "make_id": "volkswagen", "name": "Passat", "type": "sedan", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1973, "to": null }, "wikidata": null, "aliases": ["Magotan"] },
+  { "id": "volkswagen-tiguan", "make_id": "volkswagen", "name": "Tiguan", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2007, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volkswagen-touareg", "make_id": "volkswagen", "name": "Touareg", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2002, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volkswagen-polo", "make_id": "volkswagen", "name": "Polo", "type": "hatchback", "fuel": ["gasoline", "diesel"], "markets": ["eu", "latam", "africa", "asia"], "production": { "from": 1975, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volkswagen-troc", "make_id": "volkswagen", "name": "T-Roc", "type": "crossover", "fuel": ["gasoline", "diesel"], "markets": ["eu", "asia"], "production": { "from": 2017, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volkswagen-id4", "make_id": "volkswagen", "name": "ID.4", "type": "suv", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2020, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volkswagen-id3", "make_id": "volkswagen", "name": "ID.3", "type": "hatchback", "fuel": ["electric"], "markets": ["eu", "asia"], "production": { "from": 2019, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volkswagen-amarok", "make_id": "volkswagen", "name": "Amarok", "type": "pickup", "fuel": ["diesel", "gasoline"], "markets": ["eu", "latam", "oceania"], "production": { "from": 2010, "to": null }, "wikidata": null, "aliases": [] }
+]

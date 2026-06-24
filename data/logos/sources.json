@@ -1,0 +1,86 @@
+{
+  "toyota": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Toyota_carlogo.svg/1024px-Toyota_carlogo.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "honda": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Honda.svg/1024px-Honda.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "ford": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ford_logo_flat.svg/1024px-Ford_logo_flat.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "bmw": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/1024px-BMW.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "mercedes-benz": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Mercedes-Logo.svg/1024px-Mercedes-Logo.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "volkswagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Volkswagen_logo_2019.svg/1024px-Volkswagen_logo_2019.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "audi": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Audi-Logo_2016.svg/1024px-Audi-Logo_2016.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "chevrolet": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Chevrolet_logo.svg/1024px-Chevrolet_logo.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "hyundai": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Hyundai_Motor_Company_logo.svg/1024px-Hyundai_Motor_Company_logo.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "kia": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Kia-logo.svg/1024px-Kia-logo.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "nissan": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Nissan_2020_logo.svg/1024px-Nissan_2020_logo.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "mazda": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Mazda_logo_with_emblem.svg/1024px-Mazda_logo_with_emblem.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "tesla": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Motors.svg/1024px-Tesla_Motors.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  },
+  "alfa-romeo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Alfa_Romeo_logo_%282015%29.svg/1024px-Alfa_Romeo_logo_%282015%29.svg.png",
+    "source": "wikimedia",
+    "license": "trademark_fair_use",
+    "verified": "2026-06"
+  }
+}

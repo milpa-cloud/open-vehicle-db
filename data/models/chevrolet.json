@@ -1,0 +1,11 @@
+[
+  { "id": "chevrolet-silverado", "make_id": "chevrolet", "name": "Silverado", "type": "pickup", "fuel": ["gasoline", "diesel", "electric"], "markets": ["na", "latam"], "production": { "from": 1998, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "chevrolet-colorado", "make_id": "chevrolet", "name": "Colorado", "type": "pickup", "fuel": ["gasoline", "diesel"], "markets": ["na", "latam", "asia", "oceania"], "production": { "from": 2003, "to": null }, "wikidata": null, "aliases": ["S10", "D-Max"] },
+  { "id": "chevrolet-equinox", "make_id": "chevrolet", "name": "Equinox", "type": "crossover", "fuel": ["gasoline", "electric"], "markets": ["na", "latam"], "production": { "from": 2004, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "chevrolet-traverse", "make_id": "chevrolet", "name": "Traverse", "type": "suv", "fuel": ["gasoline"], "markets": ["na", "latam", "me"], "production": { "from": 2008, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "chevrolet-malibu", "make_id": "chevrolet", "name": "Malibu", "type": "sedan", "fuel": ["gasoline", "hybrid"], "markets": ["na", "latam", "asia"], "production": { "from": 1964, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "chevrolet-spark", "make_id": "chevrolet", "name": "Spark", "type": "hatchback", "fuel": ["gasoline", "electric"], "markets": ["na", "latam", "asia"], "production": { "from": 2009, "to": null }, "wikidata": null, "aliases": ["Matiz", "Beat"] },
+  { "id": "chevrolet-camaro", "make_id": "chevrolet", "name": "Camaro", "type": "coupe", "fuel": ["gasoline"], "markets": ["na", "latam"], "production": { "from": 1966, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "chevrolet-corvette", "make_id": "chevrolet", "name": "Corvette", "type": "coupe", "fuel": ["gasoline"], "markets": ["na"], "production": { "from": 1953, "to": null }, "wikidata": null, "aliases": ["Stingray"] },
+  { "id": "chevrolet-trailblazer", "make_id": "chevrolet", "name": "Trailblazer", "type": "crossover", "fuel": ["gasoline"], "markets": ["na", "latam", "asia"], "production": { "from": 2001, "to": null }, "wikidata": null, "aliases": [] }
+]

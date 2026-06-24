@@ -1,0 +1,9 @@
+[
+  { "id": "renault-clio", "make_id": "renault", "name": "Clio", "type": "hatchback", "fuel": ["gasoline", "diesel", "hybrid"], "markets": ["eu", "latam", "me"], "production": { "from": 1990, "to": null }, "wikidata": null, "aliases": ["Symbol", "Thalia"] },
+  { "id": "renault-megane", "make_id": "renault", "name": "Mégane", "type": "hatchback", "fuel": ["gasoline", "diesel", "electric"], "markets": ["eu", "latam", "me"], "production": { "from": 1995, "to": null }, "wikidata": null, "aliases": ["Megane"] },
+  { "id": "renault-duster", "make_id": "renault", "name": "Duster", "type": "crossover", "fuel": ["gasoline", "diesel", "hybrid"], "markets": ["eu", "latam", "asia", "me", "africa"], "production": { "from": 2010, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "renault-captur", "make_id": "renault", "name": "Captur", "type": "crossover", "fuel": ["gasoline", "diesel", "hybrid", "phev"], "markets": ["eu", "latam"], "production": { "from": 2013, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "renault-zoe", "make_id": "renault", "name": "Zoé", "type": "hatchback", "fuel": ["electric"], "markets": ["eu", "latam"], "production": { "from": 2012, "to": null }, "wikidata": null, "aliases": ["Zoe"] },
+  { "id": "renault-austral", "make_id": "renault", "name": "Austral", "type": "suv", "fuel": ["gasoline", "hybrid"], "markets": ["eu"], "production": { "from": 2022, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "renault-kangoo", "make_id": "renault", "name": "Kangoo", "type": "van", "fuel": ["gasoline", "diesel", "electric"], "markets": ["eu", "latam"], "production": { "from": 1997, "to": null }, "wikidata": null, "aliases": [] }
+]

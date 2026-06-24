@@ -1,0 +1,11 @@
+[
+  { "id": "mercedes-benz-c-class", "make_id": "mercedes-benz", "name": "C-Class", "type": "sedan", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1993, "to": null }, "wikidata": null, "aliases": ["C180", "C200", "C300"] },
+  { "id": "mercedes-benz-e-class", "make_id": "mercedes-benz", "name": "E-Class", "type": "sedan", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1953, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "mercedes-benz-s-class", "make_id": "mercedes-benz", "name": "S-Class", "type": "sedan", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1972, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "mercedes-benz-glc", "make_id": "mercedes-benz", "name": "GLC", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2015, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "mercedes-benz-gle", "make_id": "mercedes-benz", "name": "GLE", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1997, "to": null }, "wikidata": null, "aliases": ["ML-Class"] },
+  { "id": "mercedes-benz-a-class", "make_id": "mercedes-benz", "name": "A-Class", "type": "hatchback", "fuel": ["gasoline", "diesel"], "markets": ["eu", "asia", "latam"], "production": { "from": 1997, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "mercedes-benz-cla", "make_id": "mercedes-benz", "name": "CLA", "type": "sedan", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2013, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "mercedes-benz-eqc", "make_id": "mercedes-benz", "name": "EQC", "type": "suv", "fuel": ["electric"], "markets": ["eu", "asia"], "production": { "from": 2019, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "mercedes-benz-g-class", "make_id": "mercedes-benz", "name": "G-Class", "type": "suv", "fuel": ["gasoline", "diesel", "electric"], "markets": ["global"], "production": { "from": 1979, "to": null }, "wikidata": null, "aliases": ["G-Wagen", "Geländewagen"] }
+]

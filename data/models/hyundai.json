@@ -1,0 +1,13 @@
+[
+  { "id": "hyundai-tucson", "make_id": "hyundai", "name": "Tucson", "type": "suv", "fuel": ["gasoline", "diesel", "hybrid", "phev"], "markets": ["global"], "production": { "from": 2004, "to": null }, "wikidata": null, "aliases": ["ix35"] },
+  { "id": "hyundai-santa-fe", "make_id": "hyundai", "name": "Santa Fe", "type": "suv", "fuel": ["gasoline", "diesel", "hybrid", "phev"], "markets": ["global"], "production": { "from": 2000, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "hyundai-elantra", "make_id": "hyundai", "name": "Elantra", "type": "sedan", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 1990, "to": null }, "wikidata": null, "aliases": ["Avante", "i30 sedan"] },
+  { "id": "hyundai-sonata", "make_id": "hyundai", "name": "Sonata", "type": "sedan", "fuel": ["gasoline", "hybrid", "phev"], "markets": ["na", "asia", "me"], "production": { "from": 1985, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "hyundai-kona", "make_id": "hyundai", "name": "Kona", "type": "crossover", "fuel": ["gasoline", "hybrid", "electric"], "markets": ["global"], "production": { "from": 2017, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "hyundai-i10", "make_id": "hyundai", "name": "i10", "type": "hatchback", "fuel": ["gasoline"], "markets": ["eu", "asia", "latam"], "production": { "from": 2007, "to": null }, "wikidata": null, "aliases": ["Grand i10", "Aura"] },
+  { "id": "hyundai-i20", "make_id": "hyundai", "name": "i20", "type": "hatchback", "fuel": ["gasoline", "diesel"], "markets": ["eu", "asia", "latam"], "production": { "from": 2008, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "hyundai-i30", "make_id": "hyundai", "name": "i30", "type": "hatchback", "fuel": ["gasoline", "diesel", "hybrid"], "markets": ["eu", "asia", "oceania"], "production": { "from": 2007, "to": null }, "wikidata": null, "aliases": ["Elantra GT"] },
+  { "id": "hyundai-ioniq5", "make_id": "hyundai", "name": "IONIQ 5", "type": "crossover", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2021, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "hyundai-ioniq6", "make_id": "hyundai", "name": "IONIQ 6", "type": "sedan", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2022, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "hyundai-palisade", "make_id": "hyundai", "name": "Palisade", "type": "suv", "fuel": ["gasoline", "hybrid"], "markets": ["na", "asia", "me"], "production": { "from": 2018, "to": null }, "wikidata": null, "aliases": [] }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": "peugeot-208", "make_id": "peugeot", "name": "208", "type": "hatchback", "fuel": ["gasoline", "diesel", "electric"], "markets": ["eu", "latam", "africa"], "production": { "from": 2012, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "peugeot-308", "make_id": "peugeot", "name": "308", "type": "hatchback", "fuel": ["gasoline", "diesel", "phev"], "markets": ["eu", "latam"], "production": { "from": 2007, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "peugeot-3008", "make_id": "peugeot", "name": "3008", "type": "suv", "fuel": ["gasoline", "diesel", "phev", "electric"], "markets": ["eu", "latam", "asia"], "production": { "from": 2008, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "peugeot-5008", "make_id": "peugeot", "name": "5008", "type": "suv", "fuel": ["gasoline", "diesel", "electric"], "markets": ["eu", "latam", "asia"], "production": { "from": 2009, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "peugeot-2008", "make_id": "peugeot", "name": "2008", "type": "crossover", "fuel": ["gasoline", "diesel", "electric"], "markets": ["eu", "latam", "africa"], "production": { "from": 2013, "to": null }, "wikidata": null, "aliases": [] }
+]

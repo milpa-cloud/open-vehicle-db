@@ -1,0 +1,8 @@
+[
+  { "id": "jeep-wrangler", "make_id": "jeep", "name": "Wrangler", "type": "suv", "fuel": ["gasoline", "phev"], "markets": ["global"], "production": { "from": 1986, "to": null }, "wikidata": null, "aliases": ["TJ", "JK", "JL"] },
+  { "id": "jeep-grand-cherokee", "make_id": "jeep", "name": "Grand Cherokee", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1992, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "jeep-compass", "make_id": "jeep", "name": "Compass", "type": "crossover", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2006, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "jeep-renegade", "make_id": "jeep", "name": "Renegade", "type": "crossover", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2014, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "jeep-gladiator", "make_id": "jeep", "name": "Gladiator", "type": "pickup", "fuel": ["gasoline"], "markets": ["na", "latam"], "production": { "from": 2019, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "jeep-cherokee", "make_id": "jeep", "name": "Cherokee", "type": "suv", "fuel": ["gasoline"], "markets": ["na", "latam", "me"], "production": { "from": 1974, "to": null }, "wikidata": null, "aliases": ["XJ", "KL"] }
+]

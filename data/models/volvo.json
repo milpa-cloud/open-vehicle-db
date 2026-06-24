@@ -1,0 +1,10 @@
+[
+  { "id": "volvo-xc90", "make_id": "volvo", "name": "XC90", "type": "suv", "fuel": ["gasoline", "diesel", "phev", "electric"], "markets": ["global"], "production": { "from": 2002, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volvo-xc60", "make_id": "volvo", "name": "XC60", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2008, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volvo-xc40", "make_id": "volvo", "name": "XC40", "type": "crossover", "fuel": ["gasoline", "diesel", "phev", "electric"], "markets": ["global"], "production": { "from": 2017, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volvo-v60", "make_id": "volvo", "name": "V60", "type": "wagon", "fuel": ["gasoline", "diesel", "phev"], "markets": ["eu", "na", "asia"], "production": { "from": 2010, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volvo-v90", "make_id": "volvo", "name": "V90", "type": "wagon", "fuel": ["gasoline", "diesel", "phev"], "markets": ["eu", "asia"], "production": { "from": 2016, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volvo-s60", "make_id": "volvo", "name": "S60", "type": "sedan", "fuel": ["gasoline", "phev"], "markets": ["global"], "production": { "from": 2000, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volvo-s90", "make_id": "volvo", "name": "S90", "type": "sedan", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1997, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "volvo-ex30", "make_id": "volvo", "name": "EX30", "type": "crossover", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2023, "to": null }, "wikidata": null, "aliases": [] }
+]

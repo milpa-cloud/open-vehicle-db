@@ -1,0 +1,17 @@
+[
+  { "id": "toyota-corolla", "make_id": "toyota", "name": "Corolla", "type": "sedan", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 1966, "to": null }, "wikidata": "Q18165", "aliases": ["Corolla Altis", "Corolla Levin"] },
+  { "id": "toyota-camry", "make_id": "toyota", "name": "Camry", "type": "sedan", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 1982, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "toyota-rav4", "make_id": "toyota", "name": "RAV4", "type": "suv", "fuel": ["gasoline", "hybrid", "phev"], "markets": ["global"], "production": { "from": 1994, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "toyota-hilux", "make_id": "toyota", "name": "Hilux", "type": "pickup", "fuel": ["diesel", "gasoline"], "markets": ["global"], "production": { "from": 1968, "to": null }, "wikidata": null, "aliases": ["Pickup", "Revo"] },
+  { "id": "toyota-land-cruiser", "make_id": "toyota", "name": "Land Cruiser", "type": "suv", "fuel": ["diesel", "gasoline"], "markets": ["global"], "production": { "from": 1951, "to": null }, "wikidata": null, "aliases": ["LC", "FJ"] },
+  { "id": "toyota-yaris", "make_id": "toyota", "name": "Yaris", "type": "hatchback", "fuel": ["gasoline", "hybrid"], "markets": ["eu", "latam", "asia"], "production": { "from": 1999, "to": null }, "wikidata": null, "aliases": ["Vitz", "Platz"] },
+  { "id": "toyota-prius", "make_id": "toyota", "name": "Prius", "type": "sedan", "fuel": ["hybrid", "phev"], "markets": ["global"], "production": { "from": 1997, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "toyota-fortuner", "make_id": "toyota", "name": "Fortuner", "type": "suv", "fuel": ["diesel", "gasoline"], "markets": ["asia", "latam", "me", "africa"], "production": { "from": 2004, "to": null }, "wikidata": null, "aliases": ["SW4"] },
+  { "id": "toyota-tacoma", "make_id": "toyota", "name": "Tacoma", "type": "pickup", "fuel": ["gasoline", "hybrid"], "markets": ["na"], "production": { "from": 1995, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "toyota-tundra", "make_id": "toyota", "name": "Tundra", "type": "pickup", "fuel": ["gasoline", "hybrid"], "markets": ["na"], "production": { "from": 1999, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "toyota-4runner", "make_id": "toyota", "name": "4Runner", "type": "suv", "fuel": ["gasoline"], "markets": ["na", "latam"], "production": { "from": 1984, "to": null }, "wikidata": null, "aliases": ["Surf"] },
+  { "id": "toyota-supra", "make_id": "toyota", "name": "Supra", "type": "coupe", "fuel": ["gasoline"], "markets": ["global"], "production": { "from": 1978, "to": null }, "wikidata": null, "aliases": ["GR Supra"] },
+  { "id": "toyota-highlander", "make_id": "toyota", "name": "Highlander", "type": "suv", "fuel": ["gasoline", "hybrid"], "markets": ["na", "asia"], "production": { "from": 2000, "to": null }, "wikidata": null, "aliases": ["Kluger"] },
+  { "id": "toyota-chr", "make_id": "toyota", "name": "C-HR", "type": "crossover", "fuel": ["gasoline", "hybrid"], "markets": ["global"], "production": { "from": 2016, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "toyota-bz4x", "make_id": "toyota", "name": "bZ4X", "type": "suv", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2022, "to": null }, "wikidata": null, "aliases": [] }
+]

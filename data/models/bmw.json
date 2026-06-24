@@ -1,0 +1,12 @@
+[
+  { "id": "bmw-3series", "make_id": "bmw", "name": "3 Series", "type": "sedan", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1975, "to": null }, "wikidata": null, "aliases": ["E90", "F30", "G20"] },
+  { "id": "bmw-5series", "make_id": "bmw", "name": "5 Series", "type": "sedan", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1972, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "bmw-7series", "make_id": "bmw", "name": "7 Series", "type": "sedan", "fuel": ["gasoline", "diesel", "phev", "electric"], "markets": ["global"], "production": { "from": 1977, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "bmw-x3", "make_id": "bmw", "name": "X3", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 2003, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "bmw-x5", "make_id": "bmw", "name": "X5", "type": "suv", "fuel": ["gasoline", "diesel", "phev"], "markets": ["global"], "production": { "from": 1999, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "bmw-x1", "make_id": "bmw", "name": "X1", "type": "crossover", "fuel": ["gasoline", "diesel", "phev", "electric"], "markets": ["global"], "production": { "from": 2009, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "bmw-1series", "make_id": "bmw", "name": "1 Series", "type": "hatchback", "fuel": ["gasoline", "diesel"], "markets": ["eu", "asia"], "production": { "from": 2004, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "bmw-m3", "make_id": "bmw", "name": "M3", "type": "sedan", "fuel": ["gasoline"], "markets": ["global"], "production": { "from": 1986, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "bmw-i4", "make_id": "bmw", "name": "i4", "type": "sedan", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2021, "to": null }, "wikidata": null, "aliases": [] },
+  { "id": "bmw-ix", "make_id": "bmw", "name": "iX", "type": "suv", "fuel": ["electric"], "markets": ["global"], "production": { "from": 2021, "to": null }, "wikidata": null, "aliases": [] }
+]
